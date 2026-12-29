@@ -1,10 +1,16 @@
 # atlas-060-b-step
 
-MonoPlugs b-step polyphonic step sequencer
+**Chord steps** · Write conditional chord sequences.
+
+![Atlas 060 Chord steps CLAP editor with Voicing, Length, Swing and Pass controls](docs/screenshot.png)
+
+[More in MIDI and tuning](https://github.com/offlineartisan/gedk-atlas#midi-and-tuning) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [surge-synthesizer/b-step](https://github.com/surge-synthesizer/b-step) (MIT / GPL-3.0 (dual)) as a real-time stereo CLAP plugin (Sampler / MIDI / Utility) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — MonoPlugs b-step polyphonic step sequencer
 
 ## Download (Linux & macOS CLAP)
 
